@@ -1,4 +1,3 @@
-
 import pandas as pd
 import numpy as np
 
@@ -44,3 +43,5 @@ for col in ['sex', 'smoker', 'region']:
     df_corr[col] = pd.factorize(df_corr[col])[0]
 
 print(df_corr.corr())
+
+# This is a demonstration of updating a file.
